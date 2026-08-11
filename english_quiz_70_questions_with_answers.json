@@ -1,0 +1,719 @@
+{
+  "part_1": [
+    {
+      "id": 1,
+      "question": "Question 11. He was living in Russia when the Revolution ______.",
+      "options": [
+        "started",
+        "has started",
+        "was starting"
+      ],
+      "answer": "started"
+    },
+    {
+      "id": 2,
+      "question": "Question 12. When her train got to the station, we ______ on the platform.",
+      "options": [
+        "were waiting",
+        "waited",
+        "have waited"
+      ],
+      "answer": "were waiting"
+    },
+    {
+      "id": 3,
+      "question": "Question 8. He was in the shower when the telephone ______.",
+      "options": [
+        "rang",
+        "ring",
+        "was ringing"
+      ],
+      "answer": "rang"
+    },
+    {
+      "id": 4,
+      "question": "Question 4. Yesterday I ______ to the library, next I had a swim, later I met Julie for coffee.",
+      "options": [
+        "went",
+        "go",
+        "have gone"
+      ],
+      "answer": "went"
+    },
+    {
+      "id": 5,
+      "question": "Question 21. I ______ with my son when you ______",
+      "options": [
+        "was playing/ called",
+        "was playing/ were calling",
+        "played/ called"
+      ],
+      "answer": "was playing/ called"
+    },
+    {
+      "id": 6,
+      "question": "Question 22. The doorbell ______ while I ______ a bath.",
+      "options": [
+        "rang/ was having",
+        "was ringing/ was having",
+        "was ringing, had"
+      ],
+      "answer": "rang/ was having"
+    },
+    {
+      "id": 7,
+      "question": "7. Do you______ her English?",
+      "options": [
+        "understand",
+        "know",
+        "test"
+      ],
+      "answer": "understand"
+    },
+    {
+      "id": 8,
+      "question": "8. I need to______ myself before the exam.",
+      "options": [
+        "learn",
+        "test",
+        "study"
+      ],
+      "answer": "test"
+    },
+    {
+      "id": 9,
+      "question": "9. People in American can't eat without______ and forks.",
+      "options": [
+        "knives",
+        "fire",
+        "food"
+      ],
+      "answer": "knives"
+    },
+    {
+      "id": 10,
+      "question": "10. This machine______ down a long time ago.",
+      "options": [
+        "broke",
+        "produced",
+        "made"
+      ],
+      "answer": "broke"
+    },
+    {
+      "id": 11,
+      "question": "11. He left me a______.",
+      "options": [
+        "message",
+        "telephone",
+        "website"
+      ],
+      "answer": "message"
+    },
+    {
+      "id": 12,
+      "question": "12. This mail contains important______.",
+      "options": [
+        "address",
+        "signs",
+        "information"
+      ],
+      "answer": "information"
+    },
+    {
+      "id": 13,
+      "question": "13. ______ are special subjects you buy on holiday.",
+      "options": [
+        "fans",
+        "hats",
+        "souvenirs"
+      ],
+      "answer": "souvenirs"
+    },
+    {
+      "id": 14,
+      "question": "14. I want to______ the hotel in advance before I arrive.",
+      "options": [
+        "sign",
+        "book",
+        "check"
+      ],
+      "answer": "book"
+    },
+    {
+      "id": 15,
+      "question": "15. Nobody has ever made a map of the______.",
+      "options": [
+        "region",
+        "forest",
+        "river"
+      ],
+      "answer": "region"
+    },
+    {
+      "id": 16,
+      "question": "16. How______ is Easter island?",
+      "options": [
+        "big",
+        "important",
+        "green"
+      ],
+      "answer": "big"
+    },
+    {
+      "id": 17,
+      "question": "17. When I ______ young, I usually ______ with my daddy in the fields.",
+      "options": [
+        "was/ played",
+        "was/play",
+        "am/ play"
+      ],
+      "answer": "was/ played"
+    },
+    {
+      "id": 18,
+      "question": "18. When my uncle was 20 he lived on a farm. He ______ vegetables and raised cattle there.",
+      "options": [
+        "grew",
+        "flew",
+        "threw"
+      ],
+      "answer": "grew"
+    },
+    {
+      "id": 19,
+      "question": "19. Steve and Brian ______ books in the living room at the moment.",
+      "options": [
+        "are reading",
+        "are watching",
+        "are buying"
+      ],
+      "answer": "are reading"
+    },
+    {
+      "id": 20,
+      "question": "20. Jason and Clara have been friends ______ more than 10 years.",
+      "options": [
+        "as",
+        "for",
+        "since"
+      ],
+      "answer": "for"
+    },
+    {
+      "id": 21,
+      "question": "21. His father usually ______ his bicycle to the town centre when he was in his village.",
+      "options": [
+        "ride",
+        "rode",
+        "ridden"
+      ],
+      "answer": "rode"
+    },
+    {
+      "id": 22,
+      "question": "22. ______ she ever ______ to Denmark?",
+      "options": [
+        "Have/ be",
+        "Has/ been",
+        "Have/ been"
+      ],
+      "answer": "Has/ been"
+    },
+    {
+      "id": 23,
+      "question": "23. The singer ______ seven songs since the concert ______.",
+      "options": [
+        "has sung/ began",
+        "sings/ begins",
+        "sang/ began"
+      ],
+      "answer": "has sung/ began"
+    },
+    {
+      "id": 24,
+      "question": "24. I miss my friend Jane very much. We ______ seen each other ______ ages.",
+      "options": [
+        "have/ since",
+        "haven't/ for",
+        "haven't/ since"
+      ],
+      "answer": "haven't/ for"
+    },
+    {
+      "id": 25,
+      "question": "25. I think Messi is ______ soccer player in the world.",
+      "options": [
+        "the best",
+        "the goodest",
+        "better"
+      ],
+      "answer": "the best"
+    },
+    {
+      "id": 26,
+      "question": "26. John is ______ than he was yesterday.",
+      "options": [
+        "sicker than",
+        "more sick",
+        "sicker"
+      ],
+      "answer": "sicker"
+    },
+    {
+      "id": 27,
+      "question": "27. I think you ______ marry with him because he is unemployed now.",
+      "options": [
+        "shouldn't",
+        "must",
+        "should"
+      ],
+      "answer": "shouldn't"
+    },
+    {
+      "id": 28,
+      "question": "28. You ______ eat more vegetables if you want to lose your weight.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "should"
+      ],
+      "answer": "should"
+    },
+    {
+      "id": 29,
+      "question": "29. What ______ you ______ do after our class finishes at three o'clock?",
+      "options": [
+        "do / has to",
+        "are / have to",
+        "do / have to"
+      ],
+      "answer": "do / have to"
+    },
+    {
+      "id": 30,
+      "question": "30. John and Cindy ______ to work every day.",
+      "options": [
+        "can going",
+        "have to go",
+        "have to going"
+      ],
+      "answer": "have to go"
+    },
+    {
+      "id": 31,
+      "question": "31. He lives near ______ Pacific Ocean.",
+      "options": [
+        "the",
+        "a",
+        "an"
+      ],
+      "answer": "the"
+    },
+    {
+      "id": 32,
+      "question": "32. When I was in ______ England., I visited ______ Tower of London.",
+      "options": [
+        "the / the",
+        "the / a",
+        "no article / the"
+      ],
+      "answer": "no article / the"
+    },
+    {
+      "id": 33,
+      "question": "33. Easter ______ is in the south-eastern Pacific Ocean.",
+      "options": [
+        "Island",
+        "Islands",
+        "Islandes"
+      ],
+      "answer": "Island"
+    },
+    {
+      "id": 34,
+      "question": "34. Can you recommend some good ______?",
+      "options": [
+        "books",
+        "a book",
+        "book"
+      ],
+      "answer": "books"
+    },
+    {
+      "id": 35,
+      "question": "35. Get me ten ______ of bread, please!",
+      "options": [
+        "loaf",
+        "loaves",
+        "loafs"
+      ],
+      "answer": "loaves"
+    },
+    {
+      "id": 36,
+      "question": "36. The ______ of these houses are tiled.",
+      "options": [
+        "roof",
+        "roofs",
+        "rooves"
+      ],
+      "answer": "roofs"
+    },
+    {
+      "id": 37,
+      "question": "37. I bought ______ this morning.",
+      "options": [
+        "a paper",
+        "much papers",
+        "many paper"
+      ],
+      "answer": "a paper"
+    },
+    {
+      "id": 38,
+      "question": "38. How much ______ did she give you yesterday?",
+      "options": [
+        "information",
+        "informations",
+        "informationes"
+      ],
+      "answer": "information"
+    },
+    {
+      "id": 39,
+      "question": "39. I opened the curtains to let in some ______.",
+      "options": [
+        "light",
+        "lights",
+        "Both A and B are correct"
+      ],
+      "answer": "light"
+    },
+    {
+      "id": 40,
+      "question": "40. Oates, who is the ______, Dubai British School, is a campaigner for a more regulated access of internet by students, and calls on parents not to allow children below 13 years of age to use mobile phones.",
+      "options": [
+        "assistant headmaster",
+        "headmaster assistant",
+        "headmaster with assistant"
+      ],
+      "answer": "assistant headmaster"
+    }
+  ],
+  "part_2_reading": {
+    "reading_text": "Travel and tourism provide services of all types for both inbound and outbound travelers and have become one of the world's fastest growing industries. International travel and tourism are the world's largest export earner and an important factor in the balance of payments of most nations. The market is increasingly diverse, covering not only traditional sunshine tourism and business trips but also many new types of travel that have developed in recent years. Tourism has become one of the world's most important sources of employment. It covers a wide range of jobs, including all branches of the travel industry, hospitality in hotels and restaurants, entertainment and recreation, as well as the tourist attractions in a region. Areas of work include Tour Operators, Travel Agencies, Tourist Boards and Tourist Information Centers, Transport Companies, Tour Guides, Tourist Attractions.",
+    "questions": [
+      {
+        "id": 41,
+        "question": "41. Which sentence is the best answer?",
+        "options": [
+          "For many countries,tourism is an important source of income.",
+          "Tourism is not an important factor in the economy of most countries.",
+          "The travel and tourism industry is no longer growing."
+        ],
+        "answer": "For many countries,tourism is an important source of income."
+      },
+      {
+        "id": 42,
+        "question": "42. What does “travel and tourism” mean?",
+        "options": [
+          "Travel and tourism means sunshine tourism and business trips.",
+          "Travel and tourism means more than sunshine tourism and business trips.",
+          "No new types of tourism have developed in recent years."
+        ],
+        "answer": "Travel and tourism means more than sunshine tourism and business trips."
+      },
+      {
+        "id": 43,
+        "question": "43. Whodoes the travel and tourism industryprovide for?",
+        "options": [
+          "The travel and tourism industry provides services only for incoming travelers.",
+          "The travel and tourism industry provides services only for travelers who want to goabroad.",
+          "Travel and tourism provide services for both above types of people."
+        ],
+        "answer": "Travel and tourism provide services for both above types of people."
+      },
+      {
+        "id": 44,
+        "question": "44. Which sentence is the best answer?",
+        "options": [
+          "There are not many jobs in travel and tourism.",
+          "There are a lot ofjobs in travel and tourism, but they are always of the same kind.",
+          "There are a lot of jobs in travel and tourism and of many types."
+        ],
+        "answer": "There are a lot of jobs in travel and tourism and of many types."
+      },
+      {
+        "id": 45,
+        "question": "45. What is the synonym of 'inbound'?",
+        "options": [
+          "Inward",
+          "Outward - bound",
+          "Outward"
+        ],
+        "answer": "Inward"
+      },
+      {
+        "id": 46,
+        "question": "46. What is the synonym of 'outbound'?",
+        "options": [
+          "Outward",
+          "Outward - bound",
+          "Inward"
+        ],
+        "answer": "Outward"
+      },
+      {
+        "id": 47,
+        "question": "47. What does “Travel agency” mean?",
+        "options": [
+          "An official organization provides information about travel",
+          "A company that decides for travel and places to stay, often selling these together as package holidays",
+          "A place that makes travel arrangements for people"
+        ],
+        "answer": "A place that makes travel arrangements for people"
+      },
+      {
+        "id": 48,
+        "question": "48. What does “Tour operator” mean?",
+        "options": [
+          "An official organization provides information about travel",
+          "A company that decides for travel and places to stay, often selling these together as package holidays",
+          "A place that makes travel arrangements for people"
+        ],
+        "answer": "A company that decides for travel and places to stay, often selling these together as package holidays"
+      },
+      {
+        "id": 49,
+        "question": "49. What does “Tour Board” mean?",
+        "options": [
+          "An official organization provides information about travel",
+          "A company that decides for travel and places to stay, often selling these together as package holidays",
+          "A place that makes travel arrangements for people"
+        ],
+        "answer": "An official organization provides information about travel"
+      },
+      {
+        "id": 50,
+        "question": "50. Choose the sentence which the same meaning is as “Travel and tourism provide services of all types for both inboundand outbound travelers”",
+        "options": [
+          "Travel and tourismnot onlyprovide services of all types for inboundbut also for outbound",
+          "Both inbound and outbound are provided services of all types by travel and tourism",
+          "Travel and tourismdo not provide services of all types for inbound and outbount"
+        ],
+        "answer": "Both inbound and outbound are provided services of all types by travel and tourism"
+      }
+    ]
+  },
+  "part_3_reading": {
+    "reading_text": "An Unexpected Holiday\n\nSuddenly, before two years ago, my aunt was rushed to hospital needing emergency surgery. She was fine but not very well enough to go on the two-week holiday she had booked months ahead. She asked for me if I wanted to go in her place. I jumped at the opportunity as I had never been to abroad before. Getting time off work was being easily arranged but doing last minute shopping was harder. There it seemed to be no shop that stocked swimming suits in mid-January! Finally, I got everything ready. As well as being a little nervous of flying, I was worried whether I would find a company. Everyone reassured me that I would meet lots of people and make friends in no any time at all. It felt like ages waiting for the plane to take off next morning. My holiday turned out that to be wonderful. Why? Because of I met lots of interesting people, and because I had the chance to relax.",
+    "questions": [
+      {
+        "id": 51,
+        "question": "51. What tense is regular used in the text?",
+        "options": [
+          "Present simple",
+          "Past simple",
+          "Present perfect"
+        ],
+        "answer": "Past simple"
+      },
+      {
+        "id": 52,
+        "question": "52. What does the article mean?",
+        "options": [
+          "A trip that you planned for a long time",
+          "A trip that you unplanned before",
+          "A trip that makes you happy"
+        ],
+        "answer": "A trip that you unplanned before"
+      },
+      {
+        "id": 53,
+        "question": "53. Why didn't writer's aunt go on the trip?",
+        "options": [
+          "She had an emergency surgery",
+          "She was busy at working",
+          "She wanted a surprise for the writer"
+        ],
+        "answer": "She had an emergency surgery"
+      },
+      {
+        "id": 54,
+        "question": "54. Choose the best similar sentence to “She was fine but not very well enough to go”",
+        "options": [
+          "She was not fine enough to go",
+          "She was too fine enough to go",
+          "She was so fine that she could go"
+        ],
+        "answer": "She was not fine enough to go"
+      },
+      {
+        "id": 55,
+        "question": "55. How long did the trip take?",
+        "options": [
+          "About 18 days",
+          "About 16 days",
+          "About 14 days"
+        ],
+        "answer": "About 14 days"
+      },
+      {
+        "id": 56,
+        "question": "56. How often has the writer gone abroad?",
+        "options": [
+          "Regularly",
+          "Seldom",
+          "Not yet"
+        ],
+        "answer": "Seldom"
+      },
+      {
+        "id": 57,
+        "question": "57. What made the writer difficult when arranging for the trip?",
+        "options": [
+          "Getting time off work",
+          "Doing shopping",
+          "Completing all works"
+        ],
+        "answer": "Doing shopping"
+      },
+      {
+        "id": 58,
+        "question": "58. What is NOT synonym of 'reassure'?",
+        "options": [
+          "Discourage",
+          "Assure",
+          "Comfort"
+        ],
+        "answer": "Discourage"
+      },
+      {
+        "id": 59,
+        "question": "59. What was the writer worried about?",
+        "options": [
+          "Flying",
+          "Travelling alone",
+          "Losing"
+        ],
+        "answer": "Travelling alone"
+      },
+      {
+        "id": 60,
+        "question": "60. What things made the writer feel happy after the trip?",
+        "options": [
+          "The writer had a chance to travel",
+          "The writer could be relaxedafter hard working",
+          "The writer met new friends and had time to relax"
+        ],
+        "answer": "The writer met new friends and had time to relax"
+      }
+    ]
+  },
+  "part_4_reading_tf": {
+    "reading_text": "Is Tourism Profitable?\n\nWe know that tourism is very important for the revenue of some countries. Economically, tourism can create jobs for local people and bring money into the country.\n\nTourism development usually starts with the construction of hotels, resorts and other places for tourists to stay. In addition, there may be restaurants, night clubs, and recreation facilities such as golf courses, tennis courts, swimming pools, and marinas. Whenever possible, tourism developers prefer to build on the coast, where the hotel will front on a beach and perhaps a coral reef, yet the coast is the most fragile and vulnerable area on an island.\n\nBuilding roads, airports and docks may be positive as well as negative. Such facilities benefit local people as well as tourists, reducing the isolation of remote areas and increasing the convenience of travel within the country and overseas. Tourism development can thus support useful expenditures that could not be justified for the local people alone.\n\nThe social impacts of tourism may also be important. People can have jobs. Most jobs for local people in the tourist industry are as servants, house maids, waiters, gardeners and other menial work. There also appear a lot of shops and small cafes where people can buy something unusual made by local people or have a snack. These and other social effects may be among the most important long-term impacts of tourism development.\n\nImprovements that help tourism, like better transportation, tree planting, restoration of historic sites, urban beautification and cleanliness, also improve the environment for the local population. Tourism development can help to stimulate general community improvement.",
+    "questions": [
+      {
+        "id": 61,
+        "question": "61. Tourism is very important in most countries",
+        "options": [
+          "True",
+          "False",
+          "Not given"
+        ],
+        "answer": "False"
+      },
+      {
+        "id": 62,
+        "question": "62. Many facilities appear with the development of tourism",
+        "options": [
+          "True",
+          "False",
+          "Not given"
+        ],
+        "answer": "True"
+      },
+      {
+        "id": 63,
+        "question": "63. The socialimpactsof tourism negatively",
+        "options": [
+          "True",
+          "False",
+          "Not given"
+        ],
+        "answer": "False"
+      },
+      {
+        "id": 64,
+        "question": "64. Tourism can improve environmentfor the local pollution",
+        "options": [
+          "True",
+          "False",
+          "Not given"
+        ],
+        "answer": "True"
+      },
+      {
+        "id": 65,
+        "question": "65. Tourism can create jobs for local people",
+        "options": [
+          "True",
+          "False",
+          "Not given"
+        ],
+        "answer": "True"
+      },
+      {
+        "id": 66,
+        "question": "66. Tourismdevelopers prefer to buildrecreation facilities at the hotel or a center",
+        "options": [
+          "True",
+          "False",
+          "Not given"
+        ],
+        "answer": "Not given"
+      },
+      {
+        "id": 67,
+        "question": "67. Building roads, airports and docks may be positive as well as negative",
+        "options": [
+          "True",
+          "False",
+          "Not given"
+        ],
+        "answer": "True"
+      },
+      {
+        "id": 68,
+        "question": "68. Most jobs for local people in the tourist industry are as menial works",
+        "options": [
+          "True",
+          "False",
+          "Not given"
+        ],
+        "answer": "True"
+      },
+      {
+        "id": 69,
+        "question": "69. The social effects may be among the most important short-term impacts of tourism development.",
+        "options": [
+          "True",
+          "False",
+          "Not given"
+        ],
+        "answer": "False"
+      },
+      {
+        "id": 70,
+        "question": "70. Improvements that help tourism, like better transportation, tree planting, restoration of historic sites, urban beautification and cleanliness",
+        "options": [
+          "True",
+          "False",
+          "Not given"
+        ],
+        "answer": "True"
+      }
+    ]
+  }
+}
